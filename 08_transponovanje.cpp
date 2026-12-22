@@ -2,7 +2,11 @@
 #include <iostream>
 
 void transponuj(const int izvor[][3], int rezultat[][2]) {
-    // TODO: dopunite funkciju.
+    for (int red = 0; red < 2; ++red) {
+        for (int kolona = 0; kolona < 3; ++kolona) {
+            rezultat[kolona][red] = izvor[red][kolona];
+        }
+    }
 }
 
 int main() {
