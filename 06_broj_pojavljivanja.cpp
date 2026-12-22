@@ -16,8 +16,15 @@ bool sadrzi(const int matrica[][kolone], int redovi, int x) {
 
 // Samostalno: prebrojte sva pojavljivanja vrijednosti x.
 int brojPojavljivanja(const int matrica[][kolone], int redovi, int x) {
-    // TODO: dopunite funkciju.
-    return 0;
+    int broj = 0;
+    for (int red = 0; red < redovi; ++red) {
+        for (int kolona = 0; kolona < kolone; ++kolona) {
+            if (matrica[red][kolona] == x) {
+                ++broj;
+            }
+        }
+    }
+    return broj;
 }
 
 int main() {
