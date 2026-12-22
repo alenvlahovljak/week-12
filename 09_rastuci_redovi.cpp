@@ -3,13 +3,22 @@
 constexpr int kolone = 4;
 
 bool strogoRastuciRed(const int matrica[][kolone], int red) {
-    // TODO: dopunite funkciju.
-    return false;
+    for (int kolona = 1; kolona < kolone; ++kolona) {
+        if (matrica[red][kolona - 1] >= matrica[red][kolona]) {
+            return false;
+        }
+    }
+    return true;
 }
 
 int brojRastucihRedova(const int matrica[][kolone], int redovi) {
-    // TODO: dopunite funkciju.
-    return 0;
+    int broj = 0;
+    for (int red = 0; red < redovi; ++red) {
+        if (strogoRastuciRed(matrica, red)) {
+            ++broj;
+        }
+    }
+    return broj;
 }
 
 int main() {
