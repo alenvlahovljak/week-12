@@ -15,8 +15,13 @@ int najmanjiUKoloni(const int matrica[][kolone], int redovi, int kolona) {
 
 // Samostalno: najveci element zadane kolone.
 int najveciUKoloni(const int matrica[][kolone], int redovi, int kolona) {
-    // TODO: dopunite funkciju.
-    return 0;
+    int najveci = matrica[0][kolona];
+    for (int red = 1; red < redovi; ++red) {
+        if (matrica[red][kolona] > najveci) {
+            najveci = matrica[red][kolona];
+        }
+    }
+    return najveci;
 }
 
 int main() {
