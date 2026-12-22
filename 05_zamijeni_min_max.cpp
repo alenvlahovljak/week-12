@@ -13,7 +13,23 @@ void ispisi(const int matrica[][kolone], int redovi) {
 
 // Samostalno: zamijenite prvo pojavljivanje minimuma i maksimuma.
 void zamijeniMinMax(int matrica[][kolone], int redovi) {
-    // TODO: dopunite funkciju.
+    int redMin = 0, kolonaMin = 0;
+    int redMax = 0, kolonaMax = 0;
+    for (int red = 0; red < redovi; ++red) {
+        for (int kolona = 0; kolona < kolone; ++kolona) {
+            if (matrica[red][kolona] < matrica[redMin][kolonaMin]) {
+                redMin = red;
+                kolonaMin = kolona;
+            }
+            if (matrica[red][kolona] > matrica[redMax][kolonaMax]) {
+                redMax = red;
+                kolonaMax = kolona;
+            }
+        }
+    }
+    int pomocna = matrica[redMin][kolonaMin];
+    matrica[redMin][kolonaMin] = matrica[redMax][kolonaMax];
+    matrica[redMax][kolonaMax] = pomocna;
 }
 
 int main() {
