@@ -13,8 +13,11 @@ int zbirGlavne(const int matrica[][velicina]) {
 
 // Samostalno: na sporednoj dijagonali zbir indeksa je velicina - 1.
 int zbirSporedne(const int matrica[][velicina]) {
-    // TODO: dopunite funkciju.
-    return 0;
+    int zbir = 0;
+    for (int i = 0; i < velicina; ++i) {
+        zbir += matrica[i][velicina - 1 - i];
+    }
+    return zbir;
 }
 
 int main() {
