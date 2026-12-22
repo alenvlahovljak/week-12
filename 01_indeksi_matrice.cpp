@@ -16,8 +16,15 @@ int brojParnih(const int matrica[][3], int redovi) {
 
 // Samostalno: prebrojte negativne elemente.
 int brojNegativnih(const int matrica[][3], int redovi) {
-    // TODO: dopunite funkciju.
-    return 0;
+    int broj = 0;
+    for (int red = 0; red < redovi; ++red) {
+        for (int kolona = 0; kolona < 3; ++kolona) {
+            if (matrica[red][kolona] < 0) {
+                ++broj;
+            }
+        }
+    }
+    return broj;
 }
 
 int main() {
