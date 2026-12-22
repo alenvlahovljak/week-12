@@ -17,8 +17,19 @@ int brojPozitivnih(const int matrica[][kapacitet], int redovi, int kolone) {
 
 // Samostalno: vratite prosjek pozitivnih elemenata, ili 0 ako ih nema.
 double prosjekPozitivnih(const int matrica[][kapacitet], int redovi, int kolone) {
-    // TODO: dopunite funkciju.
-    return 0;
+    int zbir = 0;
+    for (int red = 0; red < redovi; ++red) {
+        for (int kolona = 0; kolona < kolone; ++kolona) {
+            if (matrica[red][kolona] > 0) {
+                zbir += matrica[red][kolona];
+            }
+        }
+    }
+    int broj = brojPozitivnih(matrica, redovi, kolone);
+    if (broj == 0) {
+        return 0;
+    }
+    return static_cast<double>(zbir) / broj;
 }
 
 int main() {
