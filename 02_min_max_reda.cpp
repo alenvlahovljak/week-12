@@ -15,8 +15,13 @@ int najmanjiURedu(const int matrica[][kolone], int red) {
 
 // Samostalno: najveci element zadanog reda.
 int najveciURedu(const int matrica[][kolone], int red) {
-    // TODO: dopunite funkciju.
-    return 0;
+    int najveci = matrica[red][0];
+    for (int kolona = 1; kolona < kolone; ++kolona) {
+        if (matrica[red][kolona] > najveci) {
+            najveci = matrica[red][kolona];
+        }
+    }
+    return najveci;
 }
 
 int main() {
